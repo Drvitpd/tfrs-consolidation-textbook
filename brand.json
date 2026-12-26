@@ -1,0 +1,18 @@
+{
+ "book": "การจัดทำงบการเงินรวมระดับบัณฑิตศึกษา",
+ "status": "cover-approved",
+ "approved": "27 ธ.ค. 2569",
+ "cover_bg_top": "#4A2361",
+ "cover_bg_bottom": "#1F0B2C",
+ "book_color": "#F9A462",
+ "book_color_text": "#1F0B2C",
+ "accent": "#E8731B",
+ "accent_text": "#122255",
+ "contrast": {
+  "white_on_bg_top": 12.32,
+  "white_on_bg_bottom": 18.38,
+  "accent_text_on_accent": 4.98,
+  "book_color_text_on_book_color": 9.2
+ },
+ "_note": "ค่าจาก cover/cover.py ชุดสี aubergine_nogold (ผู้แต่งเลือกแบบ ก2) ไม่มีแถบสีประจำเล่ม"
+}
